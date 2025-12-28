@@ -1,5 +1,68 @@
-$bgColor:rgb(37, 78, 189);
+//importaçõa de arquivos
+@use 'variaveis';
+@use 'hero';
+
+//importaçao das fontes
+@font-face {
+    font-family: Avenir;
+    src: url(../../fonts/Avenir-Regular.woff2);
+    font-weight: 400;
+}
+@font-face {
+    font-family: Avenir;
+    src: url(../../fonts/Avenir-Bold.woff2);
+    font-weight: 700;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
-    background-color: $bgColor;
+    background-color: variaveis.$corDeFundo;
+    font-size: Avenir, sans_serif;
 }
+
+//mixin para o tamanho dos textos
+
+@mixin text($fontSize: 16px) {
+    font-size: $fontSize;
+    line-height: $fontSize + 10;
+    color: variaveis.$corTextoPrincipal;
+}
+
+//mixin para os titulos dos texto
+@mixin title($fonteSize: 40px) {
+    @include text($fonteSize);
+    color: variaveis.$corTextoPrincipal;
+}
+
+//classe com o tamnano dos da fonte dos texto
+    .text--big {
+        @include text(18px);
+    }
+    .text {
+        @include text;
+    }
+    .text-small {
+        @include  text(12px);
+    }
+
+    //classe com as configurações da fonte do link
+    .link-text {
+        @include text(12px);
+        color: variaveis.$corTextoSecundario;
+        text-decoration: underline;
+    }
+//classes para o tamanha da fonte dos Titulos
+    .title--big {
+        @include title(44px);
+    }
+    .title {
+        @include title;
+    }
+    .title--small {
+        @include title(28px);
+    }
