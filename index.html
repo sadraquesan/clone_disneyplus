@@ -29,21 +29,153 @@
             <ul class="hero__content__combos">
                 <li class="hero__content__combos__combo">
                     <img src="./src/images/logos/disney_star_plus.png" alt="Disney + - Star+ - Combo+">
-                    <button>Assine Agora</button>
+                    <button class="button">Assine Agora</button>
                     <span class="text">R$ 45,90/mês*</span>
                 </li>
                 <!--===========-->
                 <li class="hero__content__combos__combo">
                     <img src="./src/images/logos/disney_star_plus.png" alt="Disney + - Star+ - Combo+">
-                    <button>Assine Agora</button>
+                    <button class="button">Assine Agora</button>
                     <span class="text">R$ 45,90/mês*</span>
                 </li>
             </ul>
-            <p class="text-small">
+        </div>
+            <p class="text--small">
                 *O preço pode variar caso atraze o pagamento
             </p>
-        </div>
     </section>
 <!--fim da classe Hero-->
+    <section class="shows">
+        <!--MENU-->
+        <nav class="shows__tabs">
+            <button data-tab-button="em_breve"class="shows__tabs__button shows__tabs__button--is-active">Em breve</button>
+            <button data-tab-button="populares" class="shows__tabs__button">Mais Populares</button>
+            <button data-tab-button="star_plus" class="shows__tabs__button">Mais no Star+</button>
+        </nav>
+        <!--PRIMEIRA LISTA DE ITENS REFERENTE AO BOTAO BREVE-->
+        <ul data-tab-id="em_breve" class="shows__list">
+
+            <li class="shows__list__item">
+                <img src="./src/images/em_breve/willow.jpg" alt="Willow">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/em_breve/the_santa_clauses.jpg" alt="Santa">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/em_breve/desencantada.jpg" alt="Desencantada">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/em_breve/lobisomem.jpg" alt="Lobisomem">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/em_breve/sem_limites.jpg" alt="Sem Limites">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/em_breve/spidey.jpg" alt="spidey">
+            </li>
+
+        </ul>
+        <!--SEGUNDA LISTA DE ITENS-->
+        <ul data-tab-id="populares" class="shows__list ">
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_populares/bluey.jpg" alt="bluey">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_populares/cavaleira_da_lua.jpg" alt="Cavaleira">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_populares/o_incrivel_dr_pol.jpg" alt="O incrivel">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_populares/obi_wan.jpg" alt="Obi">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_populares/red.jpg" alt="Red">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_populares/tudo_igual_sqn.jpg" alt="Tudo igual">
+            </li>
+
+        </ul>
+        <!--TERCEIRA LISTA DE ITENS-->
+        <ul data-tab-id="star_plus" class="shows__list">
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_no_star_plus/belair.jpg" alt="belair">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_no_star_plus/libertadores.jpg" alt="Libertadores">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_no_star_plus/nba.jpg" alt="Nba">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_no_star_plus/os_simpson.jpg" alt="os simpson">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_no_star_plus/premier_league.jpg" alt="Premier">
+            </li>
+
+            <li class="shows__list__item">
+                <img src="./src/images/mais_no_star_plus/the_kardashians.jpg" alt="Kardashians">
+            </li>
+
+        </ul>
+    </section>
+    <!--Sessão de Planos--> 
+    <section class="plans">
+        <h2 class="title--big">Escolha seu plano</h2>
+        <ul class="plans__list">
+            <!--div do Disney+-->
+            <li class="plans__lit__item">
+                <img src="./src/images/logos/disneyplus_underline.png" alt="Disney">
+                <strong class="title--small">R$ 27,90/mês*</strong>
+                <p class="text--big">
+                    No Disney+ você encontra filmes, as últimas estreias do cinema, originais e classicos inesquecíveis.
+                </p>
+                <button class="button">Assine agora</button>
+            </li>
+            <!--dive do combo+-->
+            <li class="plans__lit__item">
+                <img src="./src/images/logos/disney_star_plus_sm.png" alt="Disney">
+                <strong class="title--small">R$ 45,90/mês*</strong>
+                <p class="text--big">
+                    Assine o Disney+ e o start+ junto. Economize e aproveite agora os 2 serviços por um preco único
+                </p>
+                <button class="button">Assine agora</button>
+            </li>
+            <!--dive do combo star+-->
+            <li class="plans__lit__item">
+                <img src="./src/images/logos/disney_star_plus_starzplay_underline.png" alt="Disney+">
+                <strong class="title--small">R$ 55,90/mês*</strong>
+                <p class="text--big">
+                    Disney+, Start+ e STARTZPLAY em um plano especial. Assine agora os três serviços juntos.
+                </p>
+                <button class="button">Assine agora</button>
+            </li>
+        </ul>
+        <p class="text--small">
+            *O preço pode variar caso a assinatura seja feito atraves de outra plantaforma.
+        </p>
+    </section>
+    <!--sessao da pagina de-->
+    
+    <!--importação do script js-->
+<script src="./src/main.js"></script>
 </body>
 </html>

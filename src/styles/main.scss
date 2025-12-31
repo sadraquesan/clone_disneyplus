@@ -1,6 +1,9 @@
 //importaçõa de arquivos
+
 @use 'variaveis';
 @use 'hero';
+@use 'shows';
+@use 'plans';
 
 //importaçao das fontes
 @font-face {
@@ -18,11 +21,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-size: Avenir, sans_serif;
 }
 
 body {
     background-color: variaveis.$corDeFundo;
-    font-size: Avenir, sans_serif;
+     // font-size: Avenir, sans_serif;aqui nao se aplica essa fonte externa, uma forma de aplicar essa fonte é no reset.
 }
 
 //mixin para o tamanho dos textos
@@ -46,7 +50,7 @@ body {
     .text {
         @include text;
     }
-    .text-small {
+    .text--small {
         @include  text(12px);
     }
 
@@ -65,4 +69,17 @@ body {
     }
     .title--small {
         @include title(28px);
+    }
+
+    .button {
+        display: block;
+        width: 100%;
+        height: 60px;
+        font-size: 18px;
+        color: variaveis.$corTextoSecundario;
+        background-color: #6421ff;
+        text-transform: uppercase;
+        border-radius: 4px;
+        margin-top: 2vw;
+        margin-bottom: 8px;
     }
